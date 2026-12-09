@@ -1,0 +1,6 @@
+{
+  "name": "분실물 보관 및 기한 관리 시스템",
+  "description": "분실물을 등록·조회하고 반환 상태와 보관 기한(이관 대상 여부)을 관리하는 대시보드",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
